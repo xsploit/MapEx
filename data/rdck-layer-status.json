@@ -1,12 +1,12 @@
 {
   "layers": {
     "address_points": {
-      "feature_count": 31738,
-      "latest_edit_epoch_ms": 1796073008000
+      "feature_count": 31803,
+      "latest_edit_epoch_ms": 1797895855000
     },
     "cadastre": {
-      "feature_count": 50815,
-      "latest_edit_epoch_ms": 1796081452000
+      "feature_count": 50816,
+      "latest_edit_epoch_ms": 1797899260000
     }
   },
   "note": "Advisory only: count and latest edit may miss changes; this does not refresh cached features.",
